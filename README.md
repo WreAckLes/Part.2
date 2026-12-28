@@ -1,20 +1,30 @@
-# Good for People — Community Impact Website
+# Good for People — Community Engagement Website (Part 2)
 
-A static website prototype exploring how a community-focused organisation could communicate its mission, services, gallery content, and ways for visitors to make enquiries.
+**Mission:** explore how a simple website can help a community initiative communicate with people and invite meaningful engagement.
 
-## Project contents
+**Purpose:** present a focused front-end concept for visitors to learn about a community initiative, view its content, and find a route to make contact or enquire. This repository is retained as a distinct academic exercise in front-end design and information architecture, separate from the broader POE organisation website.
+
+## Intended audience
+
+Community members, visitors, and prospective supporters who need a straightforward way to understand the initiative and engage with it.
+
+## Current implementation
 
 - `home.html` — primary website entry page.
 - `about us.html` — an About / services section.
-- `contact us.html`, `gallery.html`, and `inquiry.html` — additional HTML files currently sharing the same source content; these should be separated into distinct pages or consolidated in a future cleanup.
+- `contact us.html`, `gallery.html`, and `inquiry.html` — additional HTML files currently sharing the same source content; they need to be separated into distinct pages or consolidated.
 - Image assets — branding and visual content used by the prototype.
+- HTML5, Tailwind CSS via CDN, Google Fonts (Inter), and embedded CSS.
 
-## Built with
+## Delivery roadmap
 
-- HTML5
-- Tailwind CSS via CDN
-- Google Fonts (Inter)
-- CSS and embedded page styling
+| Stage | Intended outcome | Completion evidence |
+| --- | --- | --- |
+| 1. Page structure | Give each visitor journey a clear page and purpose. | About, gallery, contact, and enquiry content are distinct and linked. |
+| 2. Consistent experience | Improve navigation, mobile layout, and visual consistency. | Responsive checks and working navigation across every page. |
+| 3. Accessible content | Make information and interactions usable by more visitors. | Semantic HTML, keyboard access, form labels, and contrast checks. |
+| 4. Enquiry flow | Make the contact journey genuinely usable. | Validated form with an approved submission destination and privacy notice. |
+| 5. Project handover | Make the academic prototype easy to review and maintain. | Setup notes, content attribution, screenshots, and documented limitations. |
 
 ## Run locally
 
@@ -24,15 +34,8 @@ A static website prototype exploring how a community-focused organisation could 
 
 ## Current scope and limitations
 
-This repository is a front-end prototype. The impact counters and organisation information shown in the interface should be treated as demonstration content, not verified live organisational data. No backend, database, or live deployment is documented here.
+This repository is a front-end prototype. Impact counters and organisation information shown in the interface are demonstration content, not verified live organisational data. No backend, database, or live deployment is documented here. A live demo URL should only be added after it has been deployed and checked.
 
-The repository still needs:
-- Distinct, working navigation between the separate pages.
-- Verified content and image attribution.
-- A proper responsive-navigation check on smaller screens.
-- Functional enquiry handling if a backend or form service is added.
-- A confirmed live demo URL before one is advertised.
+## Project status
 
-## Portfolio note
-
-This project demonstrates an early community-impact website concept and front-end implementation. It is retained as part of the wider project history.
+**Static front-end academic prototype.** Its focus is the community visitor experience and front-end implementation, not a live service or verified impact-reporting platform.
