@@ -51,3 +51,11 @@ No licence file is currently present. All rights remain with the respective righ
 ## Project status
 
 **Static front-end academic prototype.** Its focus is the community visitor experience and front-end implementation, not a live service or verified impact-reporting platform.
+
+## Project documentation
+
+- [Mission](MISSION.md) — purpose, audience and success criteria.
+- [Roadmap](ROADMAP.md) — staged priorities and acceptance criteria.
+- [Architecture](ARCHITECTURE.md) — current technical baseline and proposed direction.
+- [Changelog](CHANGELOG.md) — verified project changes.
+- [Contributing](CONTRIBUTING.md) — contribution and verification guidance.
