@@ -1,6 +1,6 @@
 ![COMMUNITY ENGAGEMENT](https://capsule-render.vercel.app/api?type=waving&height=190&color=0%3A312e81%2C100%3A6366f1&text=COMMUNITY%20ENGAGEMENT&fontColor=ffffff&fontSize=32&fontAlignY=36&desc=A%20focused%20front-end%20concept%20%C2%B7%20Academic%20project&descAlignY=58&descSize=14)
 
-<p align="center"><img src="https://img.shields.io/badge/PROJECT%20STATUS-FRONT-END%2520ACADEMIC%2520PROTOTYPE-blueviolet?style=for-the-badge" alt="Project status" /> <img src="https://img.shields.io/github/last-commit/WreAckLes/Part.2?style=for-the-badge&color=0ea5e9" alt="Last commit" /></p>
+<p align="center"><img src="https://img.shields.io/badge/PROJECT%20STATUS-Frontend-Academic-Prototype-blueviolet?style=for-the-badge" alt="Project status" /> <img src="https://img.shields.io/github/last-commit/WreAckLes/Part.2?style=for-the-badge&color=0ea5e9" alt="Last commit" /></p>
 
 <p align="center"><strong>HTML · CSS · Tailwind CSS</strong></p>
 <p align="center"><img src="https://skillicons.dev/icons?i=html,css,tailwind&theme=dark" alt="Technology stack" /></p>
